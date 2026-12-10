@@ -4,7 +4,7 @@ configuration of your Ketryx project.
 
 Git-based risks are read-only in Ketryx and their select-field values must
 match the options defined in the project's risk configuration. The files ship
-with a common 5-level scale. If your demo project uses different labels, edit
+with the Ketryx demo 3-level scale (Low / Medium / High). If your demo project uses different labels, edit
 the MAPPING below (left: value in the files, right: label in Ketryx) and run:
 
     python tools/remap_risk_values.py
@@ -22,18 +22,9 @@ LIKELIHOOD_FIELDS = (
 )
 
 MAPPING = {
-    # Severity
-    "Negligible": "Negligible",
-    "Minor": "Minor",
-    "Serious": "Serious",
-    "Critical": "Critical",
-    "Catastrophic": "Catastrophic",
-    # Likelihood
-    "Improbable": "Improbable",
-    "Remote": "Remote",
-    "Occasional": "Occasional",
-    "Probable": "Probable",
-    "Frequent": "Frequent",
+    "Low": "Low",
+    "Medium": "Medium",
+    "High": "High",
 }
 
 
