@@ -9,6 +9,8 @@ Residual likelihood of occurrence (P1): Low
 Residual likelihood of harm (P2): High
 Residual severity: High
 itemIsRiskControlledBy: RQ-SYS-002, SW-PRE-001, TC-018
+Risk acceptability: Acceptable
+Benefit-risk decision: Accepted
 ---
 
 # Reduced detection performance at night
@@ -34,3 +36,7 @@ Severe injury to pedestrian.
 ### Risk controls description
 
 Controlled by RQ-SYS-002, SW-PRE-001, TC-018.
+
+### Benefit-risk analysis
+
+Residual risk remains in the upper region of the matrix because the severity of the harm cannot be reduced. It is accepted because the controls above reduce the probability as far as practicable, all control verifications pass, and the AEB pedestrian function avoids or mitigates many more pedestrian collisions in its ODD than it can cause (shadow-mode and Euro NCAP test evidence, TC-016 to TC-020).
