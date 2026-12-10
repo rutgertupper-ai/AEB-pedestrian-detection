@@ -31,16 +31,26 @@ Git-based items are read-only in Ketryx, start in **Resolved**, and move to
 
 ## 3. Align the risk configuration
 
-Git-based risks must use values that exist in the project's risk
-configuration (**Settings → Risk management**). The files use:
+Git-based risks are read-only in Ketryx, and their select fields must use the
+options of the project's risk configuration. The files are aligned with the
+Ketryx demo environment's 3-level scale:
 
-- Severity: Negligible, Minor, Serious, Critical, Catastrophic
-- Likelihood (P1 and P2): Improbable, Remote, Occasional, Probable, Frequent
+- Likelihood of occurrence (P1), likelihood of harm (P2), severity: Low, Medium, High
+- Hazard type: Functionality, Data, Security/Cyber
+- Risk acceptability: Acceptable / Not acceptable; Benefit-risk decision: Accepted
 
-If the demo project's labels differ, edit `MAPPING` in
-`tools/remap_risk_values.py`, run it, commit and push. If the project
-requires harms/hazardous situations from a predefined list, add the values in
-`items/risks/*.md` to that list (or adjust the files to existing entries).
+Hazard, Hazardous situation, Harm, Risk controls description and Benefit-risk
+analysis are rich-text fields, so they are written as `###` headings under
+`## Item fields` in the body, not in the front matter. Total probability,
+risk evaluation and initial/residual acceptability are calculated by Ketryx
+from the matrices.
+
+High-severity risks stay "Not acceptable" in the residual matrix (severity is
+not reduced by the controls) and are accepted through a benefit-risk analysis.
+RISK-009 has no risk control and no benefit-risk acceptance on purpose.
+
+If you use another project with a different scale, edit `MAPPING` in
+`tools/remap_risk_values.py` and run it.
 
 ## 4. Create an API key and GitHub settings
 
